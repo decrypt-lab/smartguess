@@ -1,0 +1,32 @@
+# Rust
+target/
+Cargo.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+dist/
+build/
+*.egg-info/
+
+# Modelos entrenados (demasiado grandes para git)
+models/*.onnx
+models/*.bin
+models/*.pt
+models/*.pth
+
+# Datasets (demasiado grandes para git)
+data/raw/rockyou.txt
+data/raw/*.txt
+data/processed/*.txt
+
+# Excepciones: datos de test pequeños
+!tests/fixtures/mini_rockyou.txt
+
+# IDE
+.vscode/settings.json
+.idea/
+*.DS_Store

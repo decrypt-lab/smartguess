@@ -1,0 +1,19 @@
+[package]
+name        = "generator"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+shared      = { path = "../shared" }
+
+ort         = { workspace = true }
+ndarray     = { workspace = true }
+rand        = { workspace = true }
+bloomfilter = { workspace = true }
+bincode     = { workspace = true }
+serde       = { workspace = true }
+serde_json  = { workspace = true }
+rayon       = { workspace = true }
+anyhow      = { workspace = true }
+thiserror   = { workspace = true }
+tracing     = { workspace = true }

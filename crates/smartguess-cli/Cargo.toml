@@ -1,0 +1,20 @@
+[package]
+name        = "smartguess-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "smartguess"
+path = "src/main.rs"
+
+[dependencies]
+shared    = { path = "../shared" }
+generator = { path = "../generator" }
+
+clap        = { workspace = true }
+anyhow      = { workspace = true }
+tracing     = { workspace = true }
+tracing-subscriber = { workspace = true }
+indicatif   = { workspace = true }
+serde_json  = { workspace = true }
+rand        = { workspace = true }
